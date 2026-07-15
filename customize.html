@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Woodora Customization</title>
+  <link rel="icon" type="image/png" href="recopy.png">
+
+  <!-- Boxicons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/3134198c88.js" crossorigin="anonymous"></script>
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Owl Carousel -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.theme.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="customize.css">
+</head>
+<body id="top">
+
+<!-- ✅ NAVBAR -->
+<nav class="navbar navbar-expand-lg" id="main-navbar">
+  <div class="container-fluid d-flex justify-content-between align-items-center">
+
+    <!-- Logo -->
+    <a class="navbar-brand" href="#">
+      <img src="logoby.png" alt="Woodora Logo" width="80" id="logoimg">
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa fa-bars"></i>
+    </button>
+
+    <!-- Nav Items -->
+    <div class="collapse navbar-collapse justify-content-center text-center" id="navbarNav">
+      <div class="navbar-nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="about.html">About</a>
+
+        <li class="nav-item dropdown d-flex align-items-center justify-content-center">
+          <a class="nav-link dropdown-toggle" href="#" id="productDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Products</a>
+          <ul class="dropdown-menu" aria-labelledby="productDropdown">
+            <li><a class="dropdown-item" href="livingroom.html">Living Room</a></li>
+            <li><a class="dropdown-item" href="bedroom.html">Bedroom</a></li>
+            <li><a class="dropdown-item" href="dining.html">Dining</a></li>
+            <li><a class="dropdown-item" href="outdoor.html">Outdoor</a></li>
+            <li><a class="dropdown-item" href="accessories.html">Accessories</a></li>
+          </ul>
+        </li>
+
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="customize.html">Customization</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+
+        <!-- Mobile Shop Button -->
+        <a class="nav-link btn-shop d-lg-none mt-3 text-center" href="#top" data-bs-toggle="modal" data-bs-target="#enquiryModal"><span>Shop Now</span></a>
+      </div>
+    </div>
+
+    <!-- Desktop Shop Button -->
+    <a class="nav-link btn-shop d-none d-lg-inline-block" href="#top" data-bs-toggle="modal" data-bs-target="#enquiryModal"><span>Shop Now</span></a>
+  </div>
+</nav>
+
+<!-- ✅ BREADCRUMB SECTION -->
+<section class="breadcrumb-section">
+  <div class="breadcrumb-overlay"></div>
+  <div class="breadcrumb-content">
+    <h2>Woodora Customization </h2>
+    <nav class="breadcrumb-nav">
+      <a href="customize.html">Customization</a>
+      <span>›</span>
+      <a href="contact.html" class="active">Contact Us</a>
+    </nav>
+  </div>
+</section>
+
+<!-- ended  -->
+<br><br>
+
+
+
+
+
+<!-- customization section  -->
+ 
+
+<!-- ===== Customize Furniture Section ===== -->
+  <section id="furn-custom-section">
+    <h2>Customize Your Furniture</h2>
+    <div id="furn-cards-container">
+
+      <!-- Sofa Card -->
+      <div class="furn-card" data-product="sofa">
+        <img src="images/sofa-red.jpg" alt="Sofa" class="furn-card-image">
+        <h3>Sofa</h3>
+        <div class="furn-card-panel">
+          <label>Choose Color:</label>
+          <select class="furn-color-select">
+            <option value="red">Red</option>
+            <option value="orange">Orange</option>
+            <option value="yellow">Yellow</option>
+            <option value="green">Green</option>
+            <option value="cyan">Cyan</option>
+            <option value="blue">Blue</option>
+            <option value="violet">Violet</option>
+            <option value="pink">Pink</option>
+            <option value="brown">Brown</option>
+            <option value="white">White</option>
+            <option value="black">Black</option>
+            <option value="gray">Gray</option>
+          </select>
+
+          <label>Choose Wood:</label>
+          <select class="furn-wood-select">
+            <option value="teak">Teak</option>
+            <option value="oak">Oak</option>
+            <option value="mahogany">Mahogany</option>
+            <option value="sheesham">Sheesham</option>
+          </select>
+
+          <label>Choose Size:</label>
+          <select class="furn-size-select">
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+          </select>
+
+          <button class="furn-customize-btn">Preview Customization</button>
+        </div>
+        <p class="furn-preview-text">Select options and click "Preview Customization"</p>
+      </div>
+
+      <!-- Chair Card -->
+      <div class="furn-card" data-product="chair">
+        <img src="images/chair-red.jpg" alt="Chair" class="furn-card-image">
+        <h3>Chair</h3>
+        <div class="furn-card-panel">
+          <label>Choose Color:</label>
+          <select class="furn-color-select">
+            <option value="red">Red</option>
+            <option value="orange">Orange</option>
+            <option value="yellow">Yellow</option>
+            <option value="green">Green</option>
+            <option value="cyan">Cyan</option>
+            <option value="blue">Blue</option>
+            <option value="violet">Violet</option>
+            <option value="pink">Pink</option>
+            <option value="brown">Brown</option>
+            <option value="white">White</option>
+            <option value="black">Black</option>
+            <option value="gray">Gray</option>
+          </select>
+
+          <label>Choose Wood:</label>
+          <select class="furn-wood-select">
+            <option value="teak">Teak</option>
+            <option value="oak">Oak</option>
+            <option value="mahogany">Mahogany</option>
+            <option value="sheesham">Sheesham</option>
+          </select>
+
+          <label>Choose Size:</label>
+          <select class="furn-size-select">
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+          </select>
+
+          <button class="furn-customize-btn">Preview Customization</button>
+        </div>
+        <p class="furn-preview-text">Select options and click "Preview Customization"</p>
+      </div>
+
+      <!-- Repeat similar blocks for Table, Bed, Wardrobe -->
+      <!-- Table Card -->
+      <div class="furn-card" data-product="table">
+        <img src="images/table-red.jpg" alt="Table" class="furn-card-image">
+        <h3>Table</h3>
+        <div class="furn-card-panel">
+          <label>Choose Color:</label>
+          <select class="furn-color-select">
+            <option value="red">Red</option>
+            <option value="orange">Orange</option>
+            <option value="yellow">Yellow</option>
+            <option value="green">Green</option>
+            <option value="cyan">Cyan</option>
+            <option value="blue">Blue</option>
+            <option value="violet">Violet</option>
+            <option value="pink">Pink</option>
+            <option value="brown">Brown</option>
+            <option value="white">White</option>
+            <option value="black">Black</option>
+            <option value="gray">Gray</option>
+          </select>
+
+          <label>Choose Wood:</label>
+          <select class="furn-wood-select">
+            <option value="teak">Teak</option>
+            <option value="oak">Oak</option>
+            <option value="mahogany">Mahogany</option>
+            <option value="sheesham">Sheesham</option>
+          </select>
+
+          <label>Choose Size:</label>
+          <select class="furn-size-select">
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+          </select>
+
+          <button class="furn-customize-btn">Preview Customization</button>
+        </div>
+        <p class="furn-preview-text">Select options and click "Preview Customization"</p>
+      </div>
+
+      <!-- Bed Card -->
+      <div class="furn-card" data-product="bed">
+        <img src="images/bed-red.jpg" alt="Bed" class="furn-card-image">
+        <h3>Bed</h3>
+        <div class="furn-card-panel">
+          <label>Choose Color:</label>
+          <select class="furn-color-select">
+            <option value="red">Red</option>
+            <option value="orange">Orange</option>
+            <option value="yellow">Yellow</option>
+            <option value="green">Green</option>
+            <option value="cyan">Cyan</option>
+            <option value="blue">Blue</option>
+            <option value="violet">Violet</option>
+            <option value="pink">Pink</option>
+            <option value="brown">Brown</option>
+            <option value="white">White</option>
+            <option value="black">Black</option>
+            <option value="gray">Gray</option>
+          </select>
+
+          <label>Choose Wood:</label>
+          <select class="furn-wood-select">
+            <option value="teak">Teak</option>
+            <option value="oak">Oak</option>
+            <option value="mahogany">Mahogany</option>
+            <option value="sheesham">Sheesham</option>
+          </select>
+
+          <label>Choose Size:</label>
+          <select class="furn-size-select">
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+          </select>
+
+          <button class="furn-customize-btn">Preview Customization</button>
+        </div>
+        <p class="furn-preview-text">Select options and click "Preview Customization"</p>
+      </div>
+
+      <!-- Wardrobe Card -->
+      <div class="furn-card" data-product="wardrobe">
+        <img src="images/wardrobe-red.jpg" alt="Wardrobe" class="furn-card-image">
+        <h3>Wardrobe</h3>
+        <div class="furn-card-panel">
+          <label>Choose Color:</label>
+          <select class="furn-color-select">
+            <option value="red">Red</option>
+            <option value="orange">Orange</option>
+            <option value="yellow">Yellow</option>
+            <option value="green">Green</option>
+            <option value="cyan">Cyan</option>
+            <option value="blue">Blue</option>
+            <option value="violet">Violet</option>
+            <option value="pink">Pink</option>
+            <option value="brown">Brown</option>
+            <option value="white">White</option>
+            <option value="black">Black</option>
+            <option value="gray">Gray</option>
+          </select>
+
+          <label>Choose Wood:</label>
+          <select class="furn-wood-select">
+            <option value="teak">Teak</option>
+            <option value="oak">Oak</option>
+            <option value="mahogany">Mahogany</option>
+            <option value="sheesham">Sheesham</option>
+          </select>
+
+          <label>Choose Size:</label>
+          <select class="furn-size-select">
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+          </select>
+
+          <button class="furn-customize-btn">Preview Customization</button>
+        </div>
+        <p class="furn-preview-text">Select options and click "Preview Customization"</p>
+      </div>
+
+    </div>
+  </section>
+<!-- we make differnece  -->
+ <!-- We Make a Difference Section -->
+<section class="difference">
+  <div class="container">
+    <h2 class="section-title">We Make a Difference</h2>
+    <p class="section-subtitle">Crafting furniture with purpose — every piece tells a story of quality, originality, and sustainability.</p>
+
+    <div class="difference-grid">
+
+      <!-- Card 1 -->
+      <div class="difference-card">
+        <div class="image-box">
+          <img src="customizeimagewhy1.jpg" alt="High Quality">
+        </div>
+        <div class="content-box">
+          <h3>High Quality</h3>
+          <p>Each product is crafted with precision using top-grade materials to ensure durability and comfort for years.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="difference-card">
+        <div class="image-box">
+          <img src="customizeimagewhy2.jpg" alt="Original Look">
+        </div>
+        <div class="content-box">
+          <h3>Original Look</h3>
+          <p>Our designs blend modern elegance with timeless appeal, giving your home a unique aesthetic identity.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="difference-card">
+        <div class="image-box">
+          <img src="customizeimagewhy3.jpg" alt="Sustainability">
+        </div>
+        <div class="content-box">
+          <h3>Sustainability</h3>
+          <p>We use eco-friendly materials and responsible methods to reduce waste and support a greener planet.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="difference-card">
+        <div class="image-box">
+          <img src="customizeimagewhy4.jpg" alt="Authenticity">
+        </div>
+        <div class="content-box">
+          <h3>Authenticity</h3>
+          <p>Every piece reflects true craftsmanship — designed, built, and finished with genuine attention to detail.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- footer section  -->
+   <footer class="woodora-footer" >
+  <!-- Wavy Top -->
+  <div class="footer-wave"></div>
+
+  <div class="container">
+    <div class="row">
+
+      <!-- Column 1: Logo + About + Back-to-Top + Social -->
+      <div class="col-md-3 footer-col">
+       <div class="footer-logo-wrapper">
+        <img src="logoby.png" alt="Woodora Logo" class="footer-logo">
+       </div>
+
+        <p class="footer-desc" style="font-size: 18px; letter-spacing: 1px;">
+          Woodora offers premium furniture collections for living, bedroom, dining, and office spaces with timeless designs.
+        </p>
+
+        <!-- Back to Top Button -->
+        <div id="back-to-top" class="back-to-top-footer">
+          <a href="#top" class="btn btn-dark" title="Back to Top">
+            <i class="fa fa-angle-up"></i>
+          </a>
+        </div>
+
+        <!-- Social Buttons -->
+        <div class="footer-social">
+          <a href="https://wa.me/918438085499?text=Hello%20Woodora" target="_blank" class="social-btn whatsapp"><i class="fa fa-whatsapp"></i></a>
+          <a href="https://instagram.com/yourpage" target="_blank" class="social-btn instagram"><i class="fa fa-instagram"></i></a>
+          <a href="https://youtube.com/yourpage" target="_blank" class="social-btn youtube"><i class="fa fa-youtube"></i></a>
+          <a href="https://facebook.com/yourpage" target="_blank" class="social-btn facebook"><i class="fa fa-facebook"></i></a>
+          <a href="https://twitter.com/yourpage" target="_blank" class="social-btn twitter"><i class="fa fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2: Contact -->
+      <div class="col-md-3 footer-col">
+        <h4>Contact Us</h4>
+        <div class="contact-item">
+          <i class="fa fa-phone"></i>
+          <a href="tel:+91 8438085499" style="font-size: 18px; letter-spacing: 1px;">+91 8438085499</a>
+          <p style="font-size: 18px; letter-spacing: 1px;">Give us a call</p>
+        </div>
+        <div class="contact-item">
+          <i class="fa fa-envelope"></i>
+          <a href="mailto:info@woodora.com" style="font-size: 18px; letter-spacing: 1px;">santhiya7454@gmail.com</a>
+          <p style="font-size: 18px; letter-spacing: 1px;">Email us</p>
+        </div>
+        <div class="contact-item">
+          <i class="fa fa-map-marker"></i>
+          <p style="font-size: 18px; letter-spacing: 1px;">Thoothukudi,TamilNadu<br>
+          1/121,East street, Rs.Puram</p>
+        </div>
+      </div>
+
+      <!-- Column 3: Quick Links -->
+      <div class="col-md-3 footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#"  style="font-size: 15px; ">Home</a></li>
+          <li><a href="#"  style="font-size: 15px; ">About</a></li>
+          <li><a href="#"  style="font-size: 15px; ">Services</a></li>
+           <li><a href="#"  style="font-size: 15px; ">Customization</a></li>
+          <li><a href="#"  style="font-size: 15px; ">Contact</a></li>
+        </ul>
+        <h4 style="font-size: 15px; font-weight: normal;">Products</h4>
+        <div class="product-links">
+          <a href="#" style="font-size: 15px; ">Living Room</a>
+          <a href="#"  style="font-size: 15px; ">Bed Room</a>
+          <a href="#"  style="font-size: 15px; ">Dining</a> 
+          <a href="#"  style="font-size: 15px; ">Office</a>
+          <a href="#"  style="font-size: 15px; ">Outdoor</a>
+          <a href="#"  style="font-size: 15px; ">Accessories</a>
+        </div>
+      </div>
+
+      <!-- Column 4: Map -->
+      <div class="col-md-3 footer-col">
+        <h4>Map</h4>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1973.1422062102274!2d77.96801003835185!3d8.471700250837765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0387d5ec720dcf%3A0x9e17f86fa0dcad2b!2sRamasubramaniyapuram%2C%20Tamil%20Nadu%20628210!5e0!3m2!1sen!2sin!4v1758876035056!5m2!1sen!2sin" width="270px" height="270" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+      </div>
+
+    </div>
+    <!-- End Row -->
+
+    <div class="footer-bottom">
+      <p style="font-size: 18px; letter-spacing: 1px;">&copy; 2025 Woodora. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal fade" id="enquiryModal" tabindex="-1" aria-labelledby="enquiryModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title" id="enquiryModalLabel">Send Us Your Enquiry</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="enquiryForm">
+          <div class="mb-3">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+          <div class="mb-3">
+            <label for="phone" class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="3" placeholder="Type your message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-success w-100">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="product.js"></script>
+ <!-- aos animation link  -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init();
+</script>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="customize.js"></script>
+</body>
+</html>
